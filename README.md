@@ -5,7 +5,7 @@ An Online Test / Examination Portal built using ASP.NET MVC (.NET) with modern U
 This project allows users to take a timed quiz without login and provides an admin-ready structure for managing questions and results.
 
 🚀 Features
-👨‍🎓 User Side
+👨‍🎓 User Side 
 
 Enter name and start test (no login/register).
 
